@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "private": true,
+  "name": "ban-hoc-5-phut-backend",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
